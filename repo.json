@@ -75,14 +75,14 @@
       "accessibility"
     ],
     "RepoUrl": "https://github.com/Kongool/Fatum",
-    "AssemblyVersion": "0.1.0.0",
+    "AssemblyVersion": "0.1.1.0",
     "DalamudApiLevel": 15,
     "IconUrl": "https://raw.githubusercontent.com/Kongool/Fatum/main/Fatum/images/icon.png",
     "ImageUrls": [],
     "IsHide": false,
     "IsTestingExclusive": false,
-    "DownloadLinkInstall": "https://github.com/Kongool/Fatum/releases/download/v0.1.0.0/latest.zip",
-    "DownloadLinkTesting": "https://github.com/Kongool/Fatum/releases/download/v0.1.0.0/latest.zip",
-    "DownloadLinkUpdate": "https://github.com/Kongool/Fatum/releases/download/v0.1.0.0/latest.zip"
+    "DownloadLinkInstall": "https://github.com/Kongool/Fatum/releases/download/v0.1.1.0/latest.zip",
+    "DownloadLinkTesting": "https://github.com/Kongool/Fatum/releases/download/v0.1.1.0/latest.zip",
+    "DownloadLinkUpdate": "https://github.com/Kongool/Fatum/releases/download/v0.1.1.0/latest.zip"
   }
 ]
