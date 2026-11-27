@@ -84,5 +84,33 @@
     "DownloadLinkInstall": "https://github.com/Kongool/Fatum/releases/download/v0.1.1.0/latest.zip",
     "DownloadLinkTesting": "https://github.com/Kongool/Fatum/releases/download/v0.1.1.0/latest.zip",
     "DownloadLinkUpdate": "https://github.com/Kongool/Fatum/releases/download/v0.1.1.0/latest.zip"
+  },
+  {
+    "Author": "Kongool",
+    "Name": "Heat Monitor Dock",
+    "InternalName": "HeatMonitorDock",
+    "Punchline": "Your PC's temperatures on an edge-dock tab, right in game.",
+    "Description": "Shows CPU, GPU, memory and drive temperatures from the Heat Monitor desktop app in an edge-dock tab you can drag to any screen edge. The tab turns amber or red when something runs hot, and flags an unexpected shutdown with its crash report. Requires Heat Monitor to be running on the PC.",
+    "ApplicableVersion": "any",
+    "Tags": [
+      "temperature",
+      "hardware",
+      "monitor",
+      "cpu",
+      "gpu"
+    ],
+    "CategoryTags": [
+      "utility"
+    ],
+    "RepoUrl": "https://github.com/Kongool/HeatMonitor",
+    "AssemblyVersion": "0.1.0.0",
+    "DalamudApiLevel": 15,
+    "IconUrl": "https://raw.githubusercontent.com/Kongool/HeatMonitor/main/Plugin/images/icon.png",
+    "ImageUrls": [],
+    "IsHide": false,
+    "IsTestingExclusive": false,
+    "DownloadLinkInstall": "https://github.com/Kongool/HeatMonitor/releases/download/v0.1.0.0/latest.zip",
+    "DownloadLinkTesting": "https://github.com/Kongool/HeatMonitor/releases/download/v0.1.0.0/latest.zip",
+    "DownloadLinkUpdate": "https://github.com/Kongool/HeatMonitor/releases/download/v0.1.0.0/latest.zip"
   }
 ]

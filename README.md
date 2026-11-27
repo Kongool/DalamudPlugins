@@ -20,6 +20,7 @@ One custom plugin repository for Kongool's Dalamud plugins.
 | Mercury | `Mercury` | [Kongool/Mercury](https://github.com/Kongool/Mercury) |
 | Parcae | `AutoFateGrind` | [Kongool/Parcae](https://github.com/Kongool/Parcae) |
 | Fatum | `Fatum` | [Kongool/Fatum](https://github.com/Kongool/Fatum) |
+| Heat Monitor Dock | `HeatMonitorDock` | [Kongool/HeatMonitor](https://github.com/Kongool/HeatMonitor) (needs the Heat Monitor desktop app from its releases) |
 
 ## Publishing an update
 
